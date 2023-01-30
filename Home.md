@@ -5,6 +5,7 @@ Hobby Us는 취미를 공유하고 함께할 사람을 찾는 20대를 위한 �
 - nextjs
 - tailwind css
 - typescript
+- google firebase
 
 ## 기능 설명
 
