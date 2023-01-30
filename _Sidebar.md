@@ -1,1 +1,1 @@
-[Wiki Home](https://github.com/changhoji/hobby-us/wiki)
+[go to Wiki Home](https://github.com/changhoji/hobby-us/wiki)
