@@ -5,13 +5,14 @@ Hobby Us는 취미를 공유하고 함께할 사람을 찾는 20대를 위한 �
 ## 기술스택
 
 -   Next.js
--   tailwind css
 -   typescript
 -   google firebase
 
 ## 기능 설명
 
 [📙 기록해요](%F0%9F%93%99%20%EA%B8%B0%EB%A1%9D%ED%95%B4%EC%9A%94)
+
+📙 함께해요 - 미구현
 
 ## 버전
 
